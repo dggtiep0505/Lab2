@@ -1,0 +1,6 @@
+Họ và tên: Dương Quang Tiệp
+Mã sinh viên: DTC235180179
+Lớp: KTPM-K22B
+Email: dtc235180179@ictu.edu.vn
+Môn học: Vận hành và bảo trì phần mềm
+Bài thực hành: Lab 2 - Thiết lập Môi trường DevOps & Áp dụng Nguyên tắc CALMS
